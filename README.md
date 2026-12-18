@@ -2,7 +2,7 @@
 
 Machine-learning virtual screening workflow for LC3 and GPCR ligands: RDKit descriptors combined with a RECAP fragment fingerprint, four classifiers (SVM, MLP, RF, XGBoost) evaluated by nested 5-fold cross-validation, and application of the trained models to a compound library.
 
-This repository accompanies the manuscript "[论文标题]" ([期刊], [年份], [DOI]).
+This repository accompanies the manuscript "A label-free screening and machine learning pipeline for protein ligand discovery".
 
 This repository is provided for **reproducibility purposes only**. It is not production software and comes with no warranty. See `LICENSE`.
 
